@@ -1,0 +1,22 @@
+{
+  "name": "express-routers-setup",
+  "version": "1.0.0",
+  "description": "This repository demonstrates how to organize routes in an Express.js project using the Router feature. Instead of keeping all routes in index.js, we will separate them into dedicated route files for better project structure and scalability.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
