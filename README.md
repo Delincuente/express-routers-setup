@@ -23,6 +23,6 @@ This repository demonstrates how to organize routes in an Express.js project usi
    ```bash
    npm install
 
-3. Install dependencies
+3. Run the project
    ```bash
    npm run dev
